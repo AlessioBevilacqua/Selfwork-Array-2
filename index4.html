@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        function media(arr) {
+            let total = arr.reduce((acc, num) => acc + num, 0);
+            return med = total / arr.length;
+        }
+        
+        let a = [3, 5, 10, 2, 8];
+        
+        console.log(media(a));
+
+        let minoriMedia = a.filter(num => num < media(a));
+
+        let maggioriMedia = a.filter(num => num > media(a));
+        
+        console.log(minoriMedia);
+
+        console.log(maggioriMedia);
+        
+        
+    </script>
+    
+</body>
+</html>
